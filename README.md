@@ -26,22 +26,22 @@ En el proyecto se trabajan las siguientes subrutinas:
 
 Proyecto calificado con un **9,42/10**.
 
-El código **superó todas las pruebas** teniendo un 10 en esta parte, incluyendo las correspondientes a las subrutinas principales y auxiliares del proyecto. Además, la **memoria del trabajo aportó valor adicional a la calificación**, al documentar el proceso de desarrollo, los casos de prueba utilizados y los errores corregidos durante la implementación, lo unico que me prejudico de forma sutil fue el examen.
+El código **superó todas las pruebas** (10/10 en esta parte), incluidas las correspondientes a las subrutinas principales y auxiliares del proyecto. Además, la **memoria del trabajo aportó valor adicional a la calificación**, al documentar el proceso de desarrollo, los casos de prueba utilizados y los errores corregidos durante la implementación.
 
 ## Pruebas y validación
 
-La práctica incluía una evaluación basada en pruebas sobre distintas subrutinas, con hitos intermedios y validación específica de rutinas como `Comprime`, `Descomprime` y `Verifica`. En la memoria del proyecto se recogen casos de prueba representativos, comprobando valores devueltos, efectos en memoria y consistencia entre compresión y descompresión. :contentReference[oaicite:3]{index=3} :contentReference[oaicite:4]{index=4}
+La práctica incluía una evaluación basada en pruebas sobre distintas subrutinas, con hitos intermedios y validación específica de rutinas como `Comprime`, `Descomprime` y `Verifica`. En la memoria del proyecto se recogen casos de prueba representativos, comprobando valores devueltos, efectos en memoria y consistencia entre compresión y descompresión.
 
-Entre los casos documentados aparecen pruebas para `LeeBit`, `Comprime`, `Descomprime` y `Verifica`, así como incidencias detectadas y corregidas durante el desarrollo, especialmente en `Comprime` y `Verifica`. :contentReference[oaicite:5]{index=5} :contentReference[oaicite:6]{index=6}
+Entre los casos documentados aparecen pruebas para `LeeBit`, `Comprime`, `Descomprime` y `Verifica`, así como incidencias detectadas y corregidas durante el desarrollo, especialmente en `Comprime` y `Verifica`.
 
 ## Memoria
 
-La memoria no se limita a describir el proyecto, sino que también recoge el trabajo realizado, el proceso de depuración, los casos de prueba empleados y las decisiones tomadas durante la implementación. Se documentan tanto pruebas proporcionadas por el departamento como pruebas adicionales diseñadas para comprobar mejor el comportamiento de las subrutinas. :contentReference[oaicite:7]{index=7}
+La memoria no se limita a describir el proyecto, sino que también recoge el trabajo realizado, el proceso de depuración, los casos de prueba empleados y las decisiones tomadas durante la implementación. Se documentan tanto pruebas proporcionadas por el departamento como pruebas adicionales diseñadas para comprobar mejor el comportamiento de las subrutinas.
 
 ## Tecnologías utilizadas
 
 - Ensamblador **Motorola 88110**
-- Emulador / entorno de trabajo **e88110** :contentReference[oaicite:8]{index=8} :contentReference[oaicite:9]{index=9}
+- Emulador / entorno de trabajo **e88110**
 
 ## Estructura del repositorio
 
@@ -51,3 +51,4 @@ La memoria no se limita a describir el proyecto, sino que también recoge el tra
 ├── src/    # Código fuente en ensamblador
 ├── bin/    # Archivos binarios
 └── docs/   # Memoria y documentación
+```
